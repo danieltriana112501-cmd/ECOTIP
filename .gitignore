@@ -1,0 +1,31 @@
+# Dependencias de Node
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Variables de entorno — NUNCA subir estas al repositorio
+.env
+.env.local
+.env.production
+
+# Credenciales de Firebase — NUNCA subir al repositorio
+google-services.json
+GoogleService-Info.plist
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+
+# Editor
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo

@@ -1,0 +1,64 @@
+{
+  "expo": {
+    "name": "Ecotip",
+    "slug": "ecotip",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2E7D32"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "co.unad.ecotip",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Ecotip necesita tu ubicación para mostrar los puntos de reciclaje más cercanos a ti.",
+        "NSCameraUsageDescription": "Ecotip necesita la cámara para escanear productos y clasificar residuos con IA.",
+        "NSPhotoLibraryUsageDescription": "Ecotip necesita acceso a tu galería para seleccionar imágenes para clasificar."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2E7D32"
+      },
+      "package": "co.unad.ecotip",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": ""
+        }
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Ecotip necesita tu ubicación para mostrar los puntos de reciclaje más cercanos."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Ecotip necesita acceso a tu galería para analizar imágenes de residuos.",
+          "cameraPermission": "Ecotip necesita la cámara para escanear y clasificar residuos."
+        }
+      ],
+      "expo-font"
+    ]
+  }
+}
